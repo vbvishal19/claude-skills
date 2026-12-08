@@ -5,6 +5,7 @@ Free, ready-to-use skills for Claude. Each folder is one skill: a `SKILL.md` fil
 | Skill | What it does |
 |---|---|
 | [check-the-deal](check-the-deal/SKILL.md) | Tells you if a Black Friday / Cyber Monday / any sale price is really a deal: exact model (spots "doorbuster" versions), usual price, 2 alternatives, seller and returns, and a Buy now / Wait / Skip verdict. |
+| [breakout-finder](breakout-finder/SKILL.md) | Finds a YouTube channel's or topic's breakout videos (views far above that channel's own median) for free, explains why they won, and suggests honest video ideas that sit next to them. No API key. |
 
 ## How to use a skill
 
